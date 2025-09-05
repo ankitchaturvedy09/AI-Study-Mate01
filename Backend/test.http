@@ -1,0 +1,6 @@
+POST http://localhost:4000/api/ai/summarize
+Content-Type: application/json
+
+{
+  "text": "Binary search is a method to find an element in a sorted array. It works by repeatedly dividing the search interval in half until the element is found or the interval becomes empty."
+}
